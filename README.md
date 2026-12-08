@@ -1,5 +1,6 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date: 08/12/2026
+## REG NO: 26016351
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
